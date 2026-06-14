@@ -1,12 +1,12 @@
 fastapi
 uvicorn
 python-multipart
-transformers
+transformers>=4.51.0
 torch
+bitsandbytes
 sentencepiece
 sacremoses
 accelerate
 torchaudio
 librosa
 imageio-ffmpeg
-python-multipart

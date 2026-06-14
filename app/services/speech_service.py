@@ -14,6 +14,7 @@ _FFMPEG_EXTENSIONS = {".webm", ".mp4", ".m4a", ".mp3", ".mpeg", ".mpg"}
 pipe = pipeline(
     "automatic-speech-recognition",
     model="openai/whisper-base",
+    device=-1,  # CPU — keep GPU VRAM free for the chat model
 )
 
 

@@ -9,6 +9,8 @@ _HF_TOKEN = os.environ.get("HF_TOKEN")
 
 _tokenizer = M2M100Tokenizer.from_pretrained(_MODEL_NAME, token=_HF_TOKEN or None)
 _model = M2M100ForConditionalGeneration.from_pretrained(_MODEL_NAME, token=_HF_TOKEN or None)
+_model.to("cpu")
+_model.eval()
 
 
 def translate_text(text: str, target_lang: str) -> str:
